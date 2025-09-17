@@ -10,4 +10,6 @@ This is where we share our goals and vision for Device Database in the Open Home
 
 **Device Database is sustainable and scalable:** we find a way to make it use the resources of the foundation wisely, and never compromising any other principle (ex. we get a donation from a manufacturer, they NEVER have access to modify information in the database provided by users).
 
-**Device Database is a communal effort: **there will be a moderation/validation system that allows the information to be published quickly but at the same time a way to get it validated so it becomes really representative, and with a sensible amount of work associated, ideally small to almost none.
+**Device Database is a communal effort:** there will be a moderation/validation system that allows the information to be published quickly but at the same time a way to get it validated so it becomes really representative, and with a sensible amount of work associated, ideally small to almost none.
+
+
