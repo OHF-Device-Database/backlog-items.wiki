@@ -12,4 +12,12 @@ This is where we share our goals and vision for Device Database in the Open Home
 
 **Device Database is a communal effort:** there will be a moderation/validation system that allows the information to be published quickly but at the same time a way to get it validated so it becomes really representative, and with a sensible amount of work associated, ideally small to almost none.
 
+Scope - MVP and follow-ups
+
+We don't have a final view of the exact product we will be shipping, because it needs to be built based on iterations. We do have however a level of scope that we aim to cover and milestones that reflect what should be achieved in each phase:
+
+1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) - called like this because there is no end value for the user, just a phase of research. We gather device information into the database to contrast the architecture decided, see potential edge cases, and foresee things that need to be adapted before the database is something consumable.
+--- This is what we are doing right now.
+2. MVP - it will have a website to navigate and some calculations to display relevant device information.
+
 
