@@ -18,7 +18,7 @@ We don't have a final view of the exact product we will be shipping, because it 
 
 1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) - called like this because there is no end value for the user, just a phase of research. We gather device information into the database to contrast the architecture decided, see potential edge cases, and foresee things that need to be adapted before the database is something consumable.
 --- This is what we are doing right now.
-2. MVP - it will have a website to navigate and some calculations to display relevant device information.
+2. MVP - it will have a website to navigate and some calculations to display relevant device information, and a way for users to contribute to validate and add to this information.
 
 | **The MVP should**                                                                | **Why?**                                                                                                            |
 |-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
