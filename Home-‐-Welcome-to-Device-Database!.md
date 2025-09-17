@@ -15,7 +15,7 @@ This is where we share our goals and vision for Device Database in the Open Home
 
 **Device Database is a communal effort:** there will be a moderation/validation system that allows the information to be published quickly but at the same time a way to get it validated so it becomes really representative, and with a sensible amount of work associated, ideally small to almost none.
 
-Scope - MVP and follow-ups
+# Scope - MVP and follow-ups
 
 We don't have a final view of the exact product we will be shipping, because it needs to be built based on iterations. We do have however a level of scope that we aim to cover and milestones that reflect what should be achieved in each phase:
 
