@@ -20,4 +20,10 @@ We don't have a final view of the exact product we will be shipping, because it 
 --- This is what we are doing right now.
 2. MVP - it will have a website to navigate and some calculations to display relevant device information.
 
-
+| **The MVP should**                                                                | **Why?**                                                                                                            |
+|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| Have an OPT IN for adding your existing HA info on devices into the database once | We need people's permission to send the info from their devices into the database. They should be on board with it. |
+| Have a consumable database (public).                                              | We need to add value as soon as we can, there is no real value in kidnappping the information any further           |
+| Have fields in this database coming from what we already know in HA Device        | Its info we already know about the devices                                                                          |
+| Have 2-3 calculation fields we believe are going to be useful (TBD)               | It will show the guiding principle of how the database will be oriented in the future.                              |
+| Have a way to make the database economically sustainable                          | It is about sustainability of the project, it needs to happen from the beginning.                                   |
