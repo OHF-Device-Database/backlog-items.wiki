@@ -1,5 +1,8 @@
 This is where we share our goals and vision for Device Database in the Open Home Foundation, all the major decisions made and how to contribute to the initiative.
 
+> [!NOTE]  
+> This document is a work in progress - it might not be complete. Please [reach out to us in Discord](https://discord.com/channels/330944238910963714/1361754948949512203) if you wanted to know more or want to get actively involved in the conversation.
+
 # Northstar - General principles
 
 **Device Database is the source of truth**: It aims to be unbiased, trusted, complete, evergreen. It should aim to represent the reality of the devices used in the ecosystem. We know it will be hard and probably not realistic, but we should aim to keep adding constantly.
