@@ -1,4 +1,4 @@
-This is where we share our goals and vision for Device Database in the Open Home Foundation, all the major decisions made and how to contribute to the initiative.
+This is where we share our vision and goals for Device Database in the Open Home Foundation, including all the major decisions made and how to contribute to this initiative.
 
 > [!NOTE]  
 > This document is a work in progress - it might not be complete. Please [reach out to us in Discord](https://discord.com/channels/330944238910963714/1361754948949512203) if you wanted to know more or want to get actively involved in the conversation.
@@ -7,13 +7,13 @@ This is where we share our goals and vision for Device Database in the Open Home
 
 **Device Database is the source of truth**: It aims to be unbiased, trusted, complete, evergreen. It should aim to represent the reality of the devices used in the ecosystem. We know it will be hard and probably not realistic, but we should aim to keep adding constantly.
 
-**Device Database respects Choice**: it should always help us see all the variables affecting our choice and not shame/praise anyone for any particular pick. There should be no "good" and "bad" devices, just devices that work under certain circumstances, and that are harder or easier to set up, mantain, etc.
+**Device Database respects Choice**: It should always help us see all the variables affecting our choice and not shame/praise anyone for any particular pick. There should be no "good" and "bad" devices, just devices that work under certain circumstances, and that are harder or easier to set up, mantain, etc.
 
-**Device Database is meaningful for the humans**: we don't need to create a manufacturer information database, we need to create it for the people using it - let's represent things like privacy specifics,  how durable its battery is, what level of home access you need, etc. (These are some wild ideas as examples, please don't take them as THIS NEEDS TO HAPPEN).
+**Device Database is meaningful for people**: We don't need to create a manufacturer information database, we need to create it for the people using it - let's represent things like privacy specifics, how durable its battery is, what level of home access you need, etc. (These are some wild ideas as examples, please don't take them as THIS NEEDS / IS GOING TO HAPPEN).
 
-**Device Database is sustainable and scalable:** we find a way to make it use the resources of the foundation wisely, and never compromising any other principle (ex. we get a donation from a manufacturer, they NEVER have access to modify information in the database provided by users).
+**Device Database is sustainable and scalable:** We find a way to make it use the resources of the foundation wisely, and never compromising any other principle (ex. we get a donation from a manufacturer, they NEVER have access to modify information in the database provided by users).
 
-**Device Database is a communal effort:** there will be a moderation/validation system that allows the information to be published quickly but at the same time a way to get it validated so it becomes really representative, and with a sensible amount of work associated, ideally small to almost none.
+**Device Database is a communal effort:** We plan to incorporate a validation and moderation system that allows the information to be published quickly, but at the same time validated meeting certain quality heuristics to become really representative, and with a sensible amount of work associated, ideally small to almost none.
 
 # Scope - MVP and follow-ups
 
@@ -30,4 +30,4 @@ We don't have a final view of the exact product we will be shipping, because it 
 | Have fields in this database coming from what we already know in HA Device        | Its info we already know about the devices                                                                                                                                                                       |
 | Have 2-3 calculation fields we believe are going to be useful (TBD)               | It will show the guiding principle of how the database will be oriented in the future.                                                                                                                           |
 | Have a way to make the database economically sustainable                          | It is about sustainability of the project, it needs to happen from the beginning.                                                                                                                                |
-| Allow people to validate the information submitted about any device               | We need to avoid a funnel for moderation, plus the bias it implies - we need to find a way to allow people to +1 and -1 to the iformation provided, use our volume calculations to represente volume, etc. (TBD) |
+| Allow people to validate the information submitted about any device               | We need to avoid a funnel for moderation, plus the bias it implies - we need to find a way to allow people to +1 and -1 to the information provided, use our volume calculations to represent volume, etc. (TBD) |
