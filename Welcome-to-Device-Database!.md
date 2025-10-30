@@ -9,7 +9,7 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 
 **Enabling Informed Choice:** The database will be designed to empower users by surfacing all relevant variables for a decision. It will always aim for objectivity, presenting facts without judgment. Our guiding philosophy is that there are no "good" or "bad" devices—only different capabilities, compatibilities, trade-offs, and requirements for users to evaluate in order to take an informed decision.
 
-**Human-Centric & Meaningful:** This database is being built for people, not as a mere collection of manufacturer specifications. We will prioritize capturing real-world, user-relevant information, such as privacy implications, long-term battery performance, and the level of home access a device requires.
+**Human-Centric & Meaningful:** This database is being built for people, not as a mere collection of manufacturer specifications. What we consider "meaningful" is not carved in stone; it is an evolving concept that will be shaped by community feedback and real-world needs. We will prioritize capturing user-relevant information, starting with concepts like privacy implications, long-term battery performance, and the level of home access a device requires.
 
 **Sustainable & Principled:** We will build the database to be scalable and sustainable, operating efficiently within the Open Home Foundation's resources. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence.
 
