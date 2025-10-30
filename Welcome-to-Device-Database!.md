@@ -5,7 +5,7 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 
 ## Our Guiding Principles: Building the Device Database
 
-**Striving for a Single Source of Truth:** The Device Database will be built as an unbiased and trusted repository for smart home devices. It will strive for comprehensiveness and aim to be evergreen, accurately reflecting the evolving ecosystem. We are committed to a process of continuous improvement on its journey to becoming the single source of truth.
+**Striving for a Single Source of Truth:** The Device Database will be built as an unbiased and trusted repository for smart home devices. It will strive for comprehensiveness and aim to be evergreen, accurately reflecting the evolving ecosystem. We are committed to a process of continuous improvement on its journey to becoming the single source of truth. We are aware this is not an easy endeavor but are committed to learning and improving along the way.
 
 **Enabling Informed Choice:** The database will be designed to empower users by surfacing all relevant variables for a decision. It will always aim for objectivity, presenting facts without judgment. Our guiding philosophy is that there are no "good" or "bad" devices—only different capabilities, trade-offs, and requirements for users to evaluate.
 
