@@ -19,8 +19,12 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 
 We are taking an iterative approach to development, which means the final product will be shaped and refined as we build. While this emergent process means we don't have a final blueprint, we have established a clear target scope and a phased roadmap. The following milestones detail the objectives for each phase:
 
-1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) - called like this because there is no end value for the user, just a phase of research. We gather device information into the database to contrast the architecture decided, see potential edge cases, and foresee things that need to be adapted before the database is something consumable.
+1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) 
+
+This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from consenting users it allows us to stress-test and uncover first edge cases to further refine before heading towards public-facing interfaces, i.e. releasing the device database to everyone.
+
 --- This is what we are doing right now.
+
 2. MVP - it will have a website to navigate and some calculations to display relevant device information, and a way for users to contribute to validate and add to this information.
 
 | **The MVP should**                                                                | **Why?**                                                                                                                                                                                                         |
