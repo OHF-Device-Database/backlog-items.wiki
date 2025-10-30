@@ -13,7 +13,7 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 
 **Sustainable & Principled:** We will build the database to be scalable and sustainable, operating efficiently within the [Open Home Foundation's](https://www.openhomefoundation.org/) resources. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence.
 
-**A Communal Effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem.
+**A Communal Effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem and single source of truth.
 
 # Scope - MVP and follow-ups
 
