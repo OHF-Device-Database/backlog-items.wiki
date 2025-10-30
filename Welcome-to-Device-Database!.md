@@ -23,7 +23,7 @@ We are taking an iterative approach to development, which means the final produc
 
 This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from consenting users it allows us to stress-test and uncover first edge cases to further refine before heading towards public-facing interfaces, i.e. releasing the device database to everyone.
 
---- This is what we are doing right now.
+-> This is what we are working on right now.
 
 2. MVP
 
