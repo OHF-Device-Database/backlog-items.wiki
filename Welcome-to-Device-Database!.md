@@ -11,7 +11,7 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 
 **Human-Centric & Meaningful:** This database is being built for people, not as a mere collection of manufacturer specifications. What we consider "meaningful" is not carved in stone; it is an evolving concept that will be shaped by community feedback and real-world needs. We will prioritize capturing user-relevant information, starting with concepts like privacy implications, long-term battery performance, and the level of home access a device requires.
 
-**Sustainable & Principled:** We will build the database to be scalable and sustainable, operating efficiently within the Open Home Foundation's resources. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence.
+**Sustainable & Principled:** We will build the database to be scalable and sustainable, operating efficiently within the [Open Home Foundation's](https://www.openhomefoundation.org/) resources. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence.
 
 **A Communal Effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem.
 
