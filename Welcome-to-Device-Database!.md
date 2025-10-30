@@ -45,4 +45,4 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 
 ## How can I contribute?
 
-* Once available (we are going to announce it), please opt in to enable sharing of your (anonymous) device information to the Device Database. Doing so will enable your Home Assistant instance to regularly submit your device information to the Device Database. Like with all other [analytics](https://analytics.home-assistant.io) data, we take privacy seriously and don't use / process personal identifiable data.
+* Once available (we are going to announce it), please opt in to enable sharing of your (anonymous) device information to the Device Database. Doing so will enable your Home Assistant instance to regularly submit your device information to the Device Database. Like with all other [analytics](https://analytics.home-assistant.io) data, we take privacy seriously and don't use / process personal identifiable data. Rest assured, you can opt out again at any time.
