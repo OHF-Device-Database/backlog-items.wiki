@@ -37,3 +37,7 @@ Leveraging the insights from the Foundational MVP, this phase will focus on laun
 | Have 2-3 calculation fields we believe are going to be useful (TBD)               | It will show the guiding principle of how the database will be oriented in the future.                                                                                                                           |
 | Have a way to make the database economically sustainable                          | It is about sustainability of the project, it needs to happen from the beginning.                                                                                                                                |
 | Allow people to validate the information submitted about any device               | We need to avoid a funnel for moderation, plus the bias it implies - we need to find a way to allow people to +1 and -1 to the information provided, use our volume calculations to represent volume, etc. (TBD) |
+
+3. Going further
+
+For now, our focus is on releasing and analyzing the results of the Foundational MVP and the initial MVP. The insights we gather, coupled with continuous community feedback, will directly inform and guide the ongoing development.
