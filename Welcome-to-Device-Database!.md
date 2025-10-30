@@ -7,7 +7,7 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 
 * **Striving for a Single Source of Truth:** The Device Database will be built as an unbiased and trusted repository for smart home devices. It will strive for comprehensiveness and aim to be evergreen, accurately reflecting the evolving ecosystem. We are committed to a process of continuous improvement on its journey to becoming the single source of truth. We are aware this is not an easy endeavor but are committed to learning and improving along the way.
 
-* **Enabling Informed Choice:** The database will be designed to empower users by surfacing all relevant variables for a decision. It will always aim for objectivity, presenting facts without judgment. Our guiding philosophy is that there are no "good" or "bad" devices—only different capabilities, compatibilities, trade-offs, and requirements for users to evaluate in order to take an informed decision.
+* **Enabling Informed Choice:** The database will be designed to empower users by surfacing all relevant variables for a decision. It will always aim for objectivity, presenting facts without judgment. Our guiding philosophy is that there are no "good" or "bad" devices—only different capabilities, compatibilities, trade-offs, and requirements for users to evaluate in order to take an informed decision. 
 
 * **Human-Centric & Meaningful:** This database is being built for people, not as a mere collection of manufacturer specifications. What we consider "meaningful" is not carved in stone; it is an evolving concept that will be shaped by community feedback and real-world needs. We will prioritize capturing user-relevant information, starting with concepts like privacy implications, long-term battery performance, and the level of home access a device requires.
 
@@ -23,9 +23,9 @@ We are taking an iterative approach to development, which means the final produc
 
 1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) 
 
-This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from consenting users it allows us to stress-test and uncover first edge cases to further refine before heading towards public-facing interfaces, i.e. releasing the device database to everyone.
+This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from consenting users it allows us to stress-test, uncover first edge cases and further refine before heading towards public-facing interfaces, i.e. releasing the device database to everyone for consumption.
 
--> This is what we are working on right now.
+This is what we are working on right now.
 
 2. [MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22MVP%22)
 
@@ -43,3 +43,7 @@ Leveraging the insights from the Foundational MVP, this phase will focus on laun
 3. Going further
 
 For now, our focus is on releasing and analyzing the results of the Foundational MVP and the initial MVP. The insights we gather, coupled with continuous community feedback, will directly inform and guide the ongoing development.
+
+## How can I contribute?
+
+* Once available, please opt in to enable sharing of your anonymous device information to the Device Database. This will enable your Home Assistant to regularly push device information to the Device Database. Like with all other [analytics](https://analytics.home-assistant.io) data, we take privacy seriously and don't use / process personal identifiable data.
