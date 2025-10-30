@@ -27,7 +27,7 @@ This initial phase is focused on building and validating the core foundation. Wh
 
 -> This is what we are working on right now.
 
-2. MVP
+2. [MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22MVP%22)
 
 Leveraging the insights from the Foundational MVP, this phase will focus on launching the first public, consumable version of the Device Database. The primary goals are to deliver initial value to users and further establishing a feedback loop. While the final scope of the initial release is flexible, it will be defined by a minimum viable set of device information. A core objective for this MVP is to also include an initial system that allows our community and the public to begin validating data and contributing to the database.
 
