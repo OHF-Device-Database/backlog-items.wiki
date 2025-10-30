@@ -15,9 +15,9 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 
 * **A Communal Effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem and single source of truth.
 
-# Scope - MVP and follow-ups
+# Scope & Phases
 
-We don't have a final view of the exact product we will be shipping, because it needs to be built based on iterations. We do have however a level of scope that we aim to cover and milestones that reflect what should be achieved in each phase:
+We are taking an iterative approach to development, which means the final product will be shaped and refined as we build. While this emergent process means we don't have a final blueprint, we have established a clear target scope and a phased roadmap. The following milestones detail the objectives for each phase:
 
 1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) - called like this because there is no end value for the user, just a phase of research. We gather device information into the database to contrast the architecture decided, see potential edge cases, and foresee things that need to be adapted before the database is something consumable.
 --- This is what we are doing right now.
