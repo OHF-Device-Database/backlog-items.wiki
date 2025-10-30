@@ -25,7 +25,9 @@ This initial phase is focused on building and validating the core foundation. Wh
 
 --- This is what we are doing right now.
 
-2. MVP - it will have a website to navigate and some calculations to display relevant device information, and a way for users to contribute to validate and add to this information.
+2. MVP
+
+Leveraging the insights from the Foundational MVP, this phase will focus on launching the first public, consumable version of the Device Database. The primary goals are to deliver initial value to users and further establishing a feedback loop. While the final scope of the initial release is flexible, it will be defined by a minimum viable set of device information. A core objective for this MVP is to also include an initial system that allows our community and the public to begin validating data and contributing to the database.
 
 | **The MVP should**                                                                | **Why?**                                                                                                                                                                                                         |
 |-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
