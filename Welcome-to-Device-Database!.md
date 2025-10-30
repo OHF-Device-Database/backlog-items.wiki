@@ -3,17 +3,17 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 > [!NOTE]  
 > This is a work in progress. Please [reach out to us in Discord](https://discord.com/channels/330944238910963714/1361754948949512203) if you wanted to know more or want to get actively involved in the conversation.
 
-# Northstar - General principles
+## Our Guiding Principles: Building the Device Database
 
-**Device Database is the source of truth**: It aims to be unbiased, trusted, complete, evergreen. It should aim to represent the reality of the devices used in the ecosystem. We know it will be hard and probably not realistic, but we should aim to keep adding and improving constantly.
+**Striving for a Single Source of Truth:** The Device Database will be built as an unbiased and trusted repository for smart home devices. It will strive for comprehensiveness and aim to be evergreen, accurately reflecting the evolving ecosystem. We are committed to a process of continuous improvement on its journey to becoming the single source of truth.
 
-**Device Database respects choice**: It should always help us see all the variables affecting our choice and not shame/praise anyone for any particular pick. There should be no "good" and "bad" devices, but just devices that work (best) under certain circumstances, and that are harder or easier to set up, maintain, etc.
+**Enabling Informed Choice:** The database will be designed to empower users by surfacing all relevant variables for a decision. It will always aim for objectivity, presenting facts without judgment. Our guiding philosophy is that there are no "good" or "bad" devices—only different capabilities, trade-offs, and requirements for users to evaluate.
 
-**Device Database is meaningful for people**: We don't need to create a manufacturer information database. We need to create it for the people using it - let's represent things like privacy, how durable its battery is, what level of home access you need, etc. (Again, note that these are some wild ideas as examples, please don't take them as THIS NEEDS / IS GOING TO HAPPEN).
+**Human-Centric & Meaningful:** This database is being built for people, not as a mere collection of manufacturer specifications. We will prioritize capturing real-world, user-relevant information, such as privacy implications, long-term battery performance, and the level of home access a device requires.
 
-**Device Database is sustainable and scalable:** We find a way to make it use the resources of the [Open Home Foundation](https://www.openhomefoundation.org/) wisely, and never compromising any of its core principle, e.g. modify entries through donations by manufacturers).
+**Sustainable & Principled:** We will build the database to be scalable and sustainable, operating efficiently within the Open Home Foundation's resources. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence.
 
-**Device Database is a communal effort:** We plan to incorporate a (simple) validation and editing system enabling a quick publishing process. To become fully representative everyone is welcome to contribute to enrich the database further to provide a solid foundation for becoming the single source of truth of devices used throughout the smart home ecosystem.
+**A Communal Effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem.
 
 # Scope - MVP and follow-ups
 
