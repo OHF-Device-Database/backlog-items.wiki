@@ -1,4 +1,4 @@
-This is where we share our vision and goals for Device Database in the Open Home Foundation, including all the major decisions made and how to contribute to this initiative.
+This is where we share our vision and goals for Device Database in the [Open Home Foundation](https://www.openhomefoundation.org/), including all the major decisions made and how to contribute to this initiative.
 
 > [!NOTE]  
 > This document is a work in progress - it might not be complete. Please [reach out to us in Discord](https://discord.com/channels/330944238910963714/1361754948949512203) if you wanted to know more or want to get actively involved in the conversation.
