@@ -5,15 +5,15 @@ This is where we share our vision and goals for Device Database in the [Open Hom
 
 # Northstar - General principles
 
-**Device Database is the source of truth**: It aims to be unbiased, trusted, complete, evergreen. It should aim to represent the reality of the devices used in the ecosystem. We know it will be hard and probably not realistic, but we should aim to keep adding constantly.
+**Device Database is the source of truth**: It aims to be unbiased, trusted, complete, evergreen. It should aim to represent the reality of the devices used in the ecosystem. We know it will be hard and probably not realistic, but we should aim to keep adding and improving constantly.
 
-**Device Database respects Choice**: It should always help us see all the variables affecting our choice and not shame/praise anyone for any particular pick. There should be no "good" and "bad" devices, just devices that work under certain circumstances, and that are harder or easier to set up, mantain, etc.
+**Device Database respects choice**: It should always help us see all the variables affecting our choice and not shame/praise anyone for any particular pick. There should be no "good" and "bad" devices, but just devices that work (best) under certain circumstances, and that are harder or easier to set up, maintain, etc.
 
-**Device Database is meaningful for people**: We don't need to create a manufacturer information database, we need to create it for the people using it - let's represent things like privacy specifics, how durable its battery is, what level of home access you need, etc. (These are some wild ideas as examples, please don't take them as THIS NEEDS / IS GOING TO HAPPEN).
+**Device Database is meaningful for people**: We don't need to create a manufacturer information database. We need to create it for the people using it - let's represent things like privacy, how durable its battery is, what level of home access you need, etc. (Again, note that these are some wild ideas as examples, please don't take them as THIS NEEDS / IS GOING TO HAPPEN).
 
-**Device Database is sustainable and scalable:** We find a way to make it use the resources of the foundation wisely, and never compromising any other principle (ex. we get a donation from a manufacturer, they NEVER have access to modify information in the database provided by users).
+**Device Database is sustainable and scalable:** We find a way to make it use the resources of the [Open Home Foundation](https://www.openhomefoundation.org/) wisely, and never compromising any of its core principle, e.g. modify entries through donations by manufacturers).
 
-**Device Database is a communal effort:** We plan to incorporate a validation and moderation system that allows the information to be published quickly, but at the same time validated meeting certain quality heuristics to become really representative, and with a sensible amount of work associated, ideally small to almost none.
+**Device Database is a communal effort:** We plan to incorporate a (simple) validation and editing system enabling a quick publishing process. To become fully representative everyone is welcome to contribute to enrich the database further to provide a solid foundation for becoming the single source of truth of devices used throughout the smart home ecosystem.
 
 # Scope - MVP and follow-ups
 
