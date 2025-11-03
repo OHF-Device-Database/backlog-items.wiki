@@ -17,7 +17,7 @@ This is where we are currently sharing our vision and goals for "Device Database
 
 ## Scope & Phases
 
-We are taking an iterative approach to development, which means the final product will be shaped and refined as we build. While this emergent process means we don't have a final blueprint, we have established a clear target scope and a phased roadmap. The following milestones detail the objectives for each phase:
+We are taking an iterative approach for launching it, which means the final product will be shaped and refined as we build. While this emergent process means we don't have a final blueprint, we have established a clear target scope and a phased roadmap. The following milestones detail the objectives for each phase:
 
 <img width="599" height="183" alt="Rollout stages" src="https://github.com/user-attachments/assets/92bdca95-0dea-4418-9a28-13197a2b219e" />
 
