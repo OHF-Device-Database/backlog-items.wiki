@@ -1,4 +1,5 @@
 This is where we are currently sharing our vision and goals for "Device Database" of the [Open Home Foundation](https://www.openhomefoundation.org/), including all the major decisions made and how to contribute to this initiative.
+We are going to move this page to its final location once we have the basic framework ready.
 
 > [!NOTE]  
 > This is a work in progress. Please [reach out to us in Discord](https://discord.com/channels/330944238910963714/1361754948949512203) if you wanted to know more or want to get actively involved in the conversation.
