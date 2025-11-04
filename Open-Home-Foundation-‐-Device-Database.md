@@ -36,13 +36,12 @@ Leveraging the insights from the Foundational MVP, this phase will focus on laun
 
 | **The MVP should**                                                                | **Why?**                                                                                                                                                                                                         |
 |-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Have an OPT IN for submitting your HA device info to the device database.  | We need user's permission for the HA instance to send device information to the database with a strict privacy focus in place.                                                                                              |
+| Have an opt-in and opt-out for submitting your HA device info to the device database.  | We need user's permission for the HA instance to send device information to the database with a strict privacy focus in place.                                                                                              |
 | Have a public consumable interface for the database.                                              | We need to share the device information collected as soon as possible to create value for our community and public audience.                                                                                                         |
 | Have first 2-3 metrics we believe are going to be useful for consumption.               | It will show the guiding principle of how the device database will be oriented going further.                                                                                                                           |
 | Have a way to make the database economically sustainable.                          | To remain sustainable we need to evaluate measures in place to make that happen. For now, (optional) affiliate links displayed on the public device page might be an option.                                                                                                                                |
-| Allow people to validate the information submitted about any device               | We need to avoid a funnel for moderation, plus the bias that comes with it. We need to find a way to allow people to e.g. +1 and -1 to the information provided or provide more context.|
-|
-| Allow people to enrich the information by e.g. art work               | In addition to having valid data we also aim to have it appealing for consumption. This includes for instance having a nice product image. |
+| Allow everyone to validate the information submitted about any device               | We need to avoid a funnel for moderation, plus the bias that comes with it. We need to find a way to allow people to e.g. +1 and -1 to the information provided or provide more context.|
+| Allow everyone to enrich the information by e.g. art work               | In addition to having valid data we also aim to have it appealing for consumption. This includes for instance having a nice product image. |
 
 3. Going further
 
