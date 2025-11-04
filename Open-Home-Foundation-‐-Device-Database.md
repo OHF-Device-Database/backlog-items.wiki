@@ -17,7 +17,7 @@ We are going to move this page to its final location once we have our framework 
 
 * **A Communal Effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem and single source of truth.
 
-## Scope & Phases
+## When is it going to be available?
 
 We are taking an iterative approach for launching the Device Database. This means that the final product will be shaped and refined as we build and progress. While this emergent process means we don't have a final blueprint, we have established a clear target scope and a phased roadmap. The following milestones detail the objectives for each phase:
 
