@@ -46,7 +46,7 @@ Leveraging the insights from the Foundational MVP, this phase will focus on laun
 
 3. Going further
 
-For now, our focus is on releasing and analyzing the results of the Foundational MVP and the initial MVP. The insights we gather, coupled with continuous community feedback, will directly inform and guide the ongoing development.
+For now, our focus is on releasing and analyzing the results of the Foundational MVP as a baseline for the initial MVP thereafter. The insights we gather, coupled with continuous community feedback, will directly inform and guide the further development.
 
 ## How can I contribute?
 
