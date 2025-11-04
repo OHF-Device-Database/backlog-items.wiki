@@ -23,14 +23,14 @@ We are taking an iterative approach for launching the Device Database. This mean
 
 <img width="599" height="183" alt="Rollout stages" src="https://github.com/user-attachments/assets/92bdca95-0dea-4418-9a28-13197a2b219e" />
 
-1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) 
+### 1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) 
 
 This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from our consenting users it allows us to stress-test, uncover first edge cases and further refine before heading towards public-facing interfaces, i.e. releasing the Device Database to everyone for consumption and further enrichment.
 
 > [!NOTE] 
 > This is what we are currently working on.
 
-2. [MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22MVP%22)
+### 2. [MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22MVP%22)
 
 Leveraging the insights from the Foundational MVP, this phase will focus on launching the first public, consumable version of the Device Database. The primary goals are to deliver initial value to our users and further establishing a feedback loop. While the final scope of the initial release is flexible, it will be defined by a minimum viable set of device information and ways to interact with it. A core objective for this MVP is to also include an initial system that allows our community and the public to begin validating data and contributing to the database.
 
@@ -43,7 +43,7 @@ Leveraging the insights from the Foundational MVP, this phase will focus on laun
 | Allow everyone to validate the information submitted about any device               | We need to avoid a funnel for moderation, plus the bias that comes with it. We need to find a way to allow people to e.g. +1 and -1 to the information provided or provide more context.|
 | Allow everyone to enrich the information by e.g. art work               | In addition to having valid data we also aim to have it appealing for consumption. This includes for instance having a nice product image. |
 
-3. Going further
+### 3. Going further
 
 For now, our focus is on releasing and analyzing the results of the Foundational MVP as a baseline for the initial MVP thereafter. The insights we gather, coupled with continuous community feedback, will directly inform and guide the further development.
 
