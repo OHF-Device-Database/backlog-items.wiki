@@ -1,4 +1,5 @@
-This is where we are currently sharing our vision and goals for "Device Database" of the [Open Home Foundation](https://www.openhomefoundation.org/), including all the major decisions made and how to contribute to this initiative.
+This is where we are currently sharing our vision and goals for the [Open Home Foundation](https://www.openhomefoundation.org/) "Device Database", including all the major decisions made and how to further contribute to this initiative. 
+
 We are going to move this page to its final location once we have the basic framework ready.
 
 > [!NOTE]  
