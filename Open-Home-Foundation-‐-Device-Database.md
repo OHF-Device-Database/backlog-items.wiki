@@ -54,14 +54,19 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 # Our submission protocol
 
 → [POST]  /api/v1/snapshot/<snapshot-version>
-‣ HA should submit a snapshot every 24h starting at a randomized epoch
-‣ the snapshot version is numeric, currently 1
-———     header     ———
-content-type: application/json
-user-agent: home-assistant/<version-triplet>
-x-device-database-submission-identifier?: <submission-identifier>
-‣ optional for initial request, for subsequent requests the identifier returned by the submission endpoint should be provided
-———  request body  ———
+
+- HA should submit a snapshot every 24h starting at a randomized epoch
+- the snapshot version is numeric, currently 1
+
+## Header
+
+`content-type: application/json`
+`user-agent: home-assistant/<version-triplet>`
+`x-device-database-submission-identifier?: <submission-identifier>`
+
+- optional for initial request, for subsequent requests the identifier returned by the submission endpoint should be provided
+
+## Request body
 `{`
 `"<integration>": {`
 `"devices": [`
@@ -104,43 +109,67 @@ x-device-database-submission-identifier?: <submission-identifier>
 `}`
 
 ← [200]
-———     header     ———
-content-type: application/json
-———      body      ———
-{
-	"submission_identifier": "<submission-identifier>"
-}
+
+## Header
+`content-type: application/json`
+
+## Body 
+`{`
+	`"submission_identifier": "<submission-identifier>"`
+`}`
+
 ← [400]
-———     header     ———
-content-type: application/json
-———      body      ———
+
+## Header
+
+`content-type: application/json`
+
+## Body
+
 `{ `
 `"message": <string>`
 `"kind": "malformed-submission"`
 `}`
 ← [400]  
-———     header     ———
-content-type: application/json
-———      body      ———
+
+## Header
+
+`content-type: application/json`
+
+## Body
+
 `{ `
 `"message": <string>, `
 `"kind": "invalid-submission-identifier"`
 `}`
-‣ HA should not attempt another submission with the provided submission identifier
+
+- HA should not attempt another submission with the provided submission identifier
+
 ← [400]  
-———     header     ———
-content-type: application/json
-———      body      ———
+
+## Header
+
+`content-type: application/json`
+
+## Body
+
 `{ `
 `"message": <string>, `
 `"kind": "expired-submission-identifier-reuse"`
 `}`
-‣ HA should not attempt another submission with the provided submission identifier
+
+- HA should not attempt another submission with the provided submission identifier
+
 ← [503]
-———     header     ———
-content-type: text/plain
-———      body      ———
-<reason>
-‣ HA should try again later; indicates that DDB is having availability trouble
+
+## Header
+
+`content-type: text/plain`
+
+## Body
+
+`<reason>`
+
+- client should try again later; indicates that DDB is having availability trouble
 
 the reputation identifier should be treated opaquely by HA
