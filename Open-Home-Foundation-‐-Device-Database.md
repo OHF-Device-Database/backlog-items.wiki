@@ -61,7 +61,9 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 ## Header
 
 _content-type: application/json_
+
 _user-agent: home-assistant/<version-triplet>_
+
 _x-device-database-submission-identifier?: <submission-identifier>_
 
 - optional for initial request, for subsequent requests the identifier returned by the submission endpoint should be provided
