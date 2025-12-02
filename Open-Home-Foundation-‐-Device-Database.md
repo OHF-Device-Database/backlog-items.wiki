@@ -66,4 +66,4 @@ As we are still in an early phase we have certain limitations.
 
 > [!NOTE]  
 > For integration owners: 
-> To ensure that your integration is included in the device database submission **please set the _integration_type_ explicitly** and refer to the limitations.
+> To ensure that your integration is included in the device database submission **please set the _integration_type_ explicitly** and refer to the [limitations](#limitations).
