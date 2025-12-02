@@ -57,7 +57,7 @@ Is available [here](https://github.com/OHF-Device-Database/device-database).
 
 ## Limitations
 
-As we are still in an early phase we have certain limitations.
+To ensure data quality specifically during this early phase, please note the following limitations:
 
 1. We only include integrations with **_integration_type_ explictly set**
 2. We only include integrations with **_integration_type_ of _device_ and _hub_**
