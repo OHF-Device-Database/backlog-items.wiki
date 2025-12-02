@@ -78,7 +78,7 @@ For each entity belonging to a device:
 
 Device snapshots do not include device names, entity names, entity IDs, state values, unique identifiers (MAC addresses, serial numbers), IP addresses, or any personally identifiable information. Device IDs are anonymized using integration-scoped indices.
 
-## Limitations
+### Limitations
 
 To ensure data quality specifically during this early phase, please note the following limitations:
 
