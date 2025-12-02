@@ -54,3 +54,11 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 ## Our submission protocol
 
 Is available [here](https://github.com/OHF-Device-Database/device-database).
+
+## Limitations
+
+As we are still in an early phase we have certain limitations.
+
+1. We only include integrations with **integration_type explictly set**
+2. We ignore service-type devices
+
