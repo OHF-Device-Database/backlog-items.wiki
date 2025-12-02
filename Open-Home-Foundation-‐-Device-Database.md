@@ -55,7 +55,7 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 
 Is available [here](https://github.com/OHF-Device-Database/device-database).
 
-## Home Assistant Snapshot content
+### Snapshot content
 
 By enabling "Device Analytics", your Home Assistant instance will automatically collect anonymous device analytics snapshots and upload them once a day to the device database.
 
