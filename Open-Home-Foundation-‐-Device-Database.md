@@ -55,6 +55,29 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 
 Is available [here](https://github.com/OHF-Device-Database/device-database).
 
+## Home Assistant Snapshot content
+
+By enabling "Device Analytics", your Home Assistant instance will automatically collect anonymous device analytics snapshots and upload them once a day to the device database.
+
+For reference, this is what a snapshot contains:
+
+For each device:
+- Integration domain
+- Manufacturer, model name, model ID
+- Hardware and software version
+- Whether the device has a configuration URL
+- Device hierarchy information (via_device relationships)
+
+For each entity belonging to a device:
+- Entity domain (light, sensor, switch, etc.)
+- Entity category (config, diagnostic, or none)
+- Original device class (temperature, humidity, etc.)
+- Unit of measurement
+- Whether it uses has_entity_name
+- Whether it has an assumed state
+
+Device snapshots do not include device names, entity names, entity IDs, state values, unique identifiers (MAC addresses, serial numbers), IP addresses, or any personally identifiable information. Device IDs are anonymized using integration-scoped indices.
+
 ## Limitations
 
 To ensure data quality specifically during this early phase, please note the following limitations:
