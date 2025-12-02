@@ -61,6 +61,6 @@ As we are still in an early phase we have certain limitations.
 
 1. We only include integrations with **integration_type explictly set**
 2. We only include integrations with **integration_type of _device_ and _hub_**
-3. We include device-type devices (device with _entry_type_ of _DeviceEntryType.DEVICE_) within _hub_ integrations that may have both device types present
-4. We ignore service-type devices (devices with _entry_type_ of _DeviceEntryType.SERVICE_)
+3. We **include device-type devices (device with _entry_type_ of _DeviceEntryType.DEVICE_) within _hub_ integrations** that may have both device types present
+4. We **ignore service-type devices** (devices with _entry_type_ of _DeviceEntryType.SERVICE_)
 
