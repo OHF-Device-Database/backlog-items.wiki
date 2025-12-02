@@ -65,4 +65,5 @@ As we are still in an early phase we have certain limitations.
 4. We **ignore service-type devices** (devices with _entry_type_ of _DeviceEntryType.SERVICE_)
 
 > [!NOTE]  
-> For integration owners: To ensure that your integration is included in the device database **please set the _integration_type_ explicitly**.
+> For integration owners: 
+> To ensure that your integration is included in the device database submission **please set the _integration_type_ explicitly** and refer to the limitations.
