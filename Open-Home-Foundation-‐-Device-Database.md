@@ -59,8 +59,8 @@ Is available [here](https://github.com/OHF-Device-Database/device-database).
 
 As we are still in an early phase we have certain limitations.
 
-1. We only include integrations with **integration_type explictly set**
-2. We only include integrations with **integration_type of _device_ and _hub_**
+1. We only include integrations with **_integration_type_ explictly set**
+2. We only include integrations with **_integration_type_ of _device_ and _hub_**
 3. We **include device-type devices within _hub_ integrations** (devices with _entry_type_ of _DeviceEntryType.DEVICE_) that may have both device types present
 4. We **ignore service-type devices** (devices with _entry_type_ of _DeviceEntryType.SERVICE_)
 
