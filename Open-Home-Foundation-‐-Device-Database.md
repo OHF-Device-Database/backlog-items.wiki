@@ -60,5 +60,6 @@ Is available [here](https://github.com/OHF-Device-Database/device-database).
 As we are still in an early phase we have certain limitations.
 
 1. We only include integrations with **integration_type explictly set**
-2. We ignore service-type devices
+2. We only include integrations with **integration_type of _device_ and _hub_**
+2. We ignore service-type devices, devices with _entry_type_ of _DeviceEntryType.SERVICE_
 
