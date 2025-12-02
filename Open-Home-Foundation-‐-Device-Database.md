@@ -63,6 +63,7 @@ To ensure data quality specifically during this early phase, please note the fol
 2. We only include integrations with **_integration_type_ of _device_ and _hub_**
 3. We **include device-type devices within _hub_ integrations** (devices with _entry_type_ of _DeviceEntryType.DEVICE_) that may have both device types present
 4. We **ignore service-type devices** (devices with _entry_type_ of _DeviceEntryType.SERVICE_)
+5. We **ignore custom integrations**
 
 > [!NOTE]  
 > For integration owners: 
