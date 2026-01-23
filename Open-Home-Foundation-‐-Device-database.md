@@ -51,7 +51,9 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 
 ## How can I contribute?
 
-* Once available (we are going to announce it), please opt in to start contributing your (anonymous) device information to the device database. Doing so will enable your Home Assistant instance to regularly submit your device information according to a publicly available submission protocol. Like with all other [analytics](https://analytics.home-assistant.io) data, we take privacy seriously and don't use / process personal identifiable data. Rest assured, you can opt out again at any time.
+* Contributing by sharing your (anonymous) Home Assistant device data is key - as this is a basis for your device database to flourish. So, be sure to participate in sharing your device data. Take a look at the submission protocol and our [Data Use Statement](https://www.openhomefoundation.org/device-database-data-use-statement/) for more information of what device data is being submitted and how it's aggregated before being openly shared with everyone. Rest assured, you can opt out again at any time. 
+
+* Apart from sharing your (anonymous) Home Assistant device data contributing to the device database is the next step. Which is something we are jointly working on together with you to find the best experience. Join us on [on Discord](https://discord.com/channels/330944238910963714/1361754948949512203) to get involved in the discussions. 
 
 ## Our submission protocol
 
@@ -59,7 +61,7 @@ Is available [here](https://github.com/OHF-Device-Database/device-database).
 
 ### Snapshot content
 
-By enabling "Device Analytics", your Home Assistant instance will automatically collect anonymous device analytics snapshots and upload them once a day to the device database.
+By enabling "Device Analytics", your Home Assistant instance will automatically collect anonymous device analytics snapshots and upload them once a day to the device database. 
 
 For reference, this is what a snapshot contains:
 
