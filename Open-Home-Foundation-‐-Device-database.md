@@ -9,7 +9,7 @@ We are going to move this page to its final location once we have our framework 
 
 At heart, we have a simple vision: _Become a real-world, open & unbiased list of smart home devices – to enable informed decisions._
 
-That’s the idea behind the Open Home Foundation Device Database: a community-powered resource built from anonymized data shared by Home Assistant users around the world. The aim: to give people the information they need to benefit from [privacy, choice, and sustainability](https://www.openhomefoundation.org/about/) in their smart homes.
+A community-powered resource built from anonymized data shared by Home Assistant users around the world to give people the information they need to benefit from [privacy, choice, and sustainability](https://www.openhomefoundation.org/about/) in their smart homes.
 
 To break that down a little, we've come up with a couple of guiding principles:
 
