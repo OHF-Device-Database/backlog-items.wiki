@@ -5,9 +5,7 @@ Here we are sharing our joint vision, goals and progress for the [Open Home Foun
 > [!NOTE]  
 > **Want to engage in more detail or share your feedback**?
 >  
-> Join our “[Device database project](https://discord.com/channels/330944238910963714/1361754948949512203)” channel on Discord 
-<img width="1" height="1" alt="image" src="https://github.com/user-attachments/assets/2b27fbd7-588b-43cb-8045-202f1303c9d2" />
-
+> Join our “[Device database project](https://discord.com/channels/330944238910963714/1361754948949512203)” channel on Discord!
 >
 > It's not just for developers; it's open to anyone curious about our work, eager to follow along, or excited to share feedback.
 > To have access to this channel, you need a specific role. To enable it, select "_I want to contribute developer skills_" or "_I want to contribute design skills_" in the _Channels & Roles settings_ in Discord.
