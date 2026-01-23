@@ -32,7 +32,9 @@ We are taking an iterative approach for launching the device database. This mean
 This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from our consenting users it allows us to stress-test, uncover first edge cases and further refine before heading towards public-facing interfaces, i.e. releasing the device database to everyone for consumption and further enrichment.
 
 > [!NOTE] 
-> This is what we are currently working on.
+> This is what we are currently working on. Engage with us on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203) 
+
+
 
 ### 2. [MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22MVP%22)
 
