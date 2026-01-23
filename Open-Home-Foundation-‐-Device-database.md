@@ -9,19 +9,19 @@ We are going to move this page to its final location once we have our framework 
 
 At heart, we have a simple vision: _Become a real-world, open & unbiased list of smart home devices – to enable informed decisions._
 
+That’s the idea behind the Open Home Foundation Device Database: a community-powered resource built from anonymized data shared by Home Assistant users around the world. The aim: to give people the information they need to benefit from [privacy, choice, and sustainability](https://www.openhomefoundation.org/about/) in their smart homes.
+
 To break that down a little, we've come up with a couple of guiding principles:
 
-* **Striving for a Single Source of Truth:** The device database will be built as an unbiased and trusted repository for smart home devices. It will strive for comprehensiveness and aim to be evergreen, accurately reflecting the evolving smart home ecosystem. We are committed to a process of continuous improvement on its journey to ultimately becoming the single source of truth. We are aware this is not an easy endeavor but are committed to learning and improving along the way.
+* **Striving for a source of truth:** The device database will be built as an unbiased and trusted repository for smart home devices. It will strive for comprehensiveness and aim to be evergreen, accurately reflecting the evolving smart home ecosystem. We are committed to a process of continuous improvement on its journey to ultimately becoming the single source of truth. We are aware this is not an easy endeavor but are committed to learning and improving along the way.
 
-* **Enabling Informed Choice:** The device database will be designed to empower users by surfacing all relevant variables for a decision. It will always aim for objectivity, presenting facts without judgment. Our guiding philosophy is that there are no "good" or "bad" devices — only different capabilities, compatibilities, trade-offs, and requirements for users to evaluate in order to take an informed decision. 
+* **Enabling informed choice:** The device database will be designed to empower users by surfacing all relevant variables for a decision. It will always aim for objectivity, presenting facts without judgment. Our guiding philosophy is that there are no "good" or "bad" devices — only different capabilities, compatibilities, trade-offs, and requirements for users to evaluate in order to take an informed decision. 
 
-* **Human-Centric & Meaningful:** This device database is being built for people like you, not just as a mere collection of manufacturer specifications. What we consider "meaningful" is not carved in stone; it is an evolving concept that will be shaped by community feedback and real-world needs. We will prioritize capturing user-relevant information, starting with concepts like privacy implications, long-term battery performance, and the level of home access a device requires.
+* **Human-Centric & meaningful:** This device database is being built for people like you, not just as a mere collection of manufacturer specifications. What we consider "meaningful" is not carved in stone; it is an evolving concept that will be shaped by community feedback and real-world needs. We will prioritize capturing user-relevant information, starting with concepts like privacy implications, long-term battery performance, and the level of home access a device requires.
 
-* **Sustainable & Principled:** We will build the database to be scalable and sustainable, operating efficiently within the [Open Home Foundation's](https://www.openhomefoundation.org/) resources. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence. 
+* **Sustainable & principled:** We will build the database to be scalable and sustainable, operating efficiently within the [Open Home Foundation's](https://www.openhomefoundation.org/) resources and our thriving community. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence. 
 
-* **A Communal Effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem and single source of truth.
-
-## When is it going to be available?
+* **A communal effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem and source of truth.
 
 We are taking an iterative approach for launching the device database. This means that the final product will be shaped and refined as we build and progress. While this emergent process means we don't have a final blueprint, we have established a clear target scope and a phased roadmap. The following milestones detail the objectives for each phase:
 
