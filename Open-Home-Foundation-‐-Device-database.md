@@ -28,9 +28,7 @@ To break that down a little, we've come up with a couple of guiding principles:
 
 * **Human-Centric & meaningful:** This device database is being built by and for people like you, not just as a mere collection of manufacturer specifications. What we consider "meaningful" is not carved in stone; it is an evolving concept that will be shaped by community feedback and real-world needs. We will prioritize capturing user-relevant information, starting with concepts like privacy implications, long-term battery performance, and the level of home access a device requires.
 
-* **Sustainable & principled:** We will build the database to be scalable and sustainable, operating efficiently within the 
-<img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" />
- [Open Home Foundation's](https://www.openhomefoundation.org/) resources and our thriving community. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence. 
+* **Sustainable & principled:** We will build the database to be scalable and sustainable, operating efficiently within the <img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" /> [Open Home Foundation's](https://www.openhomefoundation.org/) resources and our thriving community. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence. 
 
 # Where we're headed
 
