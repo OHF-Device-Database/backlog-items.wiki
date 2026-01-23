@@ -1,7 +1,7 @@
 This is where we are currently sharing our vision and goals for the [Open Home Foundation](https://www.openhomefoundation.org/) device database, including all the major decisions made and how to further contribute to this initiative. 
 
 > [!NOTE]  
-> This is a work in progress. Please [reach out to us in Discord](https://discord.com/channels/330944238910963714/1361754948949512203) if you wanted to know more or even better want to get actively involved in the conversation.
+> This is a work in progress. Engage with us [on Discord](https://discord.com/channels/330944238910963714/1361754948949512203) to get actively involved in the conversation!
 
 We are going to move this page to its final location once we have our framework ready.
 
