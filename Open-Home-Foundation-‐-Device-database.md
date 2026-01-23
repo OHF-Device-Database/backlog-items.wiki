@@ -3,7 +3,9 @@
 Here we are sharing our joint vision, goals and progress for the [Open Home Foundation](https://www.openhomefoundation.org/) device database.
 
 > [!NOTE]  
-> Engage with us [on Discord](https://discord.com/channels/330944238910963714/1361754948949512203) to get actively involved in the conversation!
+> Want to engage in more detail or share your feedback? Join our “[Device database development](https://discord.com/channels/330944238910963714/1361754948949512203)” channel on Discord! 
+> It's not just for developers; it's open to anyone curious about our work, eager to follow along, or excited to share feedback.
+> To have access to this channel, you need a specific role. To enable it, select "I want to contribute developer skills" or "I want to contribute design skills" in the Channels & Roles settings in Discord.
 
 ## What it's about
 
