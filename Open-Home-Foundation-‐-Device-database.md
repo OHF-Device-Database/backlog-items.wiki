@@ -64,9 +64,9 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 
 * Apart from sharing your (anonymous) Home Assistant device data contributing to the device database is the next step. Which is something we are jointly working on together with you to find the best experience. Join us on our [Discord project channel](https://discord.com/channels/330944238910963714/1361754948949512203) to get further involved in the discussions. 
 
-## Our submission protocol
+## How and what data is submitted
 
-Is available [here](https://github.com/OHF-Device-Database/device-database).
+The current submission implementation is openly available [here](https://github.com/OHF-Device-Database/device-database).
 
 ### Snapshot content
 
