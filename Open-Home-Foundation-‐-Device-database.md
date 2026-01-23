@@ -1,4 +1,4 @@
-<img width="1854" height="516" alt="Open Home Foundation-full wordmark-color-on-light" src="https://github.com/user-attachments/assets/f37a4400-2ea2-489e-93f0-6b72bb229f9c" />
+<img height="300" alt="Open Home Foundation-full wordmark-color-on-light" src="https://github.com/user-attachments/assets/f37a4400-2ea2-489e-93f0-6b72bb229f9c" />
 
 This is where we are currently sharing our vision and goals for the [Open Home Foundation](https://www.openhomefoundation.org/) device database, including all major decisions made and how to further contribute to this initiative.
 
