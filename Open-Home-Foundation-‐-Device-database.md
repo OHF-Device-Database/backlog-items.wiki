@@ -1,9 +1,7 @@
-This is where we are currently sharing our vision and goals for the [Open Home Foundation](https://www.openhomefoundation.org/) device database, including all the major decisions made and how to further contribute to this initiative. 
+This is where we are currently sharing our vision and goals for the [Open Home Foundation](https://www.openhomefoundation.org/) device database, including all major decisions made and how to further contribute to this initiative.
 
 > [!NOTE]  
 > This is a work in progress. Engage with us [on Discord](https://discord.com/channels/330944238910963714/1361754948949512203) to get actively involved in the conversation!
-
-We are going to move this page to its final location once we have our framework ready.
 
 ## What it's about
 
@@ -23,7 +21,7 @@ To break that down a little, we've come up with a couple of guiding principles:
 
 * **A communal effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem and source of truth.
 
-We are taking an iterative approach for launching the device database. This means that the final product will be shaped and refined as we build and progress. While this emergent process means we don't have a final blueprint, we have established a clear target scope and a phased roadmap. The following milestones detail the objectives for each phase:
+We are taking an iterative approach for launching the device database. This means that the final product will be shaped and refined as we build and progress. While this emergent process means we don't have a final blueprint, we have established a clear target and a phased roadmap. The following milestones detail the objectives for each phase:
 
 <img width="599" height="183" alt="Rollout stages" src="https://github.com/user-attachments/assets/92bdca95-0dea-4418-9a28-13197a2b219e" />
 
@@ -34,11 +32,9 @@ This initial phase is focused on building and validating the core foundation. Wh
 > [!NOTE] 
 > This is what we are currently working on. Engage with us on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203) 
 
-
-
 ### 2. [MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22MVP%22)
 
-Leveraging the insights from the Foundational MVP, this phase will focus on launching the first public, consumable version of the device database. The primary goals are to deliver initial value to our users and further establishing a feedback loop. While the final scope of the initial release is flexible, it will be defined by a minimum viable set of device information and ways to interact with it. A core objective for this MVP is to also include an initial system that allows our community and the public to begin validating data and contributing to the database.
+Leveraging the insights from the Foundational MVP, this phase will focus on launching the first public, consumable version of the device database. The primary goals are to deliver initial value to our users and further establishing a feedback loop. While the final scope of the initial release is flexible, it will be defined by a minimum viable set of device information and ways to interact with it. A core objective for this MVP is to also include an initial system that allows everyone to begin validating data and contributing to the database, including you 🥇 
 
 | **The MVP should**                                                                | **Why?**                                                                                                                                                                                                         |
 |-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
