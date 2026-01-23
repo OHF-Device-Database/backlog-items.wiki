@@ -5,7 +5,7 @@ This is where we are currently sharing our vision and goals for the [Open Home F
 
 We are going to move this page to its final location once we have our framework ready.
 
-## A simple vision
+## What it's about
 
 At heart, we have a simple vision: _Become a real-world, open & unbiased list of smart home devices – to enable informed decisions._
 
