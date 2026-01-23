@@ -5,7 +5,7 @@ Here we are sharing our joint vision, goals and progress for the <img height="15
 > [!NOTE]  
 > **Want to engage in more detail or share your feedback**?
 >  
-> Join our <img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" /> [Device database project](https://discord.com/channels/330944238910963714/1361754948949512203) channel on Discord!
+> Join our <img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" /> [device database project](https://discord.com/channels/330944238910963714/1361754948949512203) channel on Discord!
 >
 > It's not just for developers; it's open to anyone curious about our work, eager to follow along, or excited to share feedback.
 > To have access to this channel, you need a specific role. To enable it, select "_I want to contribute developer skills_" or "_I want to contribute design skills_" in the _Channels & Roles settings_ in Discord.
