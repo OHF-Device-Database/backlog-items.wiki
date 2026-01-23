@@ -62,9 +62,9 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 
 ## How can I contribute?
 
-* Contributing by sharing your (anonymous) Home Assistant device data is key - as this is a basis for your device database to flourish. So, be sure to participate in sharing your device data. Take a look at the submission protocol and our [Data Use Statement](https://www.openhomefoundation.org/device-database-data-use-statement/) for more information of what device data is being submitted and how it's aggregated before being openly shared with everyone. Rest assured, you can opt out again at any time. 
+* Contributing by sharing your (anonymous) <img height="15" alt="image" src="https://github.com/user-attachments/assets/ed44f16f-f430-4dc5-b369-2de113da168b" /> Home Assistant device data is key - as this is a basis for your device database to flourish. So, be sure to participate in sharing your device data. Take a look at the submission protocol and our [Data Use Statement](https://www.openhomefoundation.org/device-database-data-use-statement/) for more information of what device data is being submitted and how it's aggregated before being openly shared with everyone. Rest assured, you can opt out again at any time. 
 
-* Apart from sharing your (anonymous) Home Assistant device data contributing to the device database is the next step. Which is something we are jointly working on together with you to find the best experience. Join us on our [Discord project channel](https://discord.com/channels/330944238910963714/1361754948949512203) to get further involved in the discussions. 
+* Apart from sharing your (anonymous) <img height="15" alt="image" src="https://github.com/user-attachments/assets/ed44f16f-f430-4dc5-b369-2de113da168b" /> Home Assistant device data contributing to the device database is the next step. Which is something we are jointly working on together with you to find the best experience. Join us on our [Discord project channel](https://discord.com/channels/330944238910963714/1361754948949512203) to get further involved in the discussions. 
 
 ## How and what data is submitted
 
