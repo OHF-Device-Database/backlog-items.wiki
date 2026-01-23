@@ -1,6 +1,6 @@
 <img height="150" alt="Open Home Foundation-full wordmark-color-on-light" src="https://github.com/user-attachments/assets/f37a4400-2ea2-489e-93f0-6b72bb229f9c" />
 
-This is where we are currently sharing our vision and goals for the [Open Home Foundation](https://www.openhomefoundation.org/) device database, including all major decisions made and how to further contribute to this initiative.
+This is where we are sharing our vision, goals and joint progress for the [Open Home Foundation](https://www.openhomefoundation.org/) device database.
 
 > [!NOTE]  
 > This is a work in progress. Engage with us [on Discord](https://discord.com/channels/330944238910963714/1361754948949512203) to get actively involved in the conversation!
