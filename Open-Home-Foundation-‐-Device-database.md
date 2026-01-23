@@ -14,7 +14,7 @@ Here we are sharing our joint vision, goals and progress for the [Open Home Foun
 
 At heart, we have a simple vision: _Become a real-world, open & unbiased list of smart home devices – to enable informed decisions._
 
-A community-powered resource built from anonymized data shared by Home Assistant users around the world to give everyone the information they need to benefit from [privacy, choice, and sustainability](https://www.openhomefoundation.org/about/) in their smart homes.
+A community-powered resource built from anonymized data shared by [Home Assistant](https://www.home-assistant.io) users around the world to give everyone the information they need to benefit from [privacy, choice, and sustainability](https://www.openhomefoundation.org/about/) in their smart homes.
 
 To break that down a little, we've come up with a couple of guiding principles:
 
