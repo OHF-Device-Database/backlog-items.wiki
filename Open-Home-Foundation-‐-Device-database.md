@@ -68,7 +68,7 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 
 ## How and what data is submitted
 
-The current submission implementation like the device database itself is openly available [here](https://github.com/OHF-Device-Database/device-database).
+The device database implementation is available [here](https://github.com/OHF-Device-Database/device-database).
 
 ### Submission content
 
