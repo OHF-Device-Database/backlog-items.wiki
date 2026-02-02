@@ -32,6 +32,11 @@ To break that down a little, we've come up with a couple of guiding principles:
 
 * **Sustainable & principled:** We will build the database to be scalable and sustainable, operating efficiently within the <img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" /> [Open Home Foundation's](https://www.openhomefoundation.org/) resources and our thriving community. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence. 
 
+# Thoughts on collaboration and general flows
+
+To have some basic guardrails and guide further discussions we have prepared [this document](https://docs.google.com/document/d/1s8UQ-FvM7-fVt19XgsP3exDvScc9cl6AiPSg1sqXNAA/edit?usp=sharing).
+It's by no means "final" but more to be treated as a living guidance.  
+
 # Where we're headed
 
 We are taking an iterative approach for launching the device database. This means that the final product will be shaped and refined as we build and progress. While this emergent process means we don't have a final blueprint, we have established a clear target and a phased roadmap. The following milestones detail the objectives for each phase:
