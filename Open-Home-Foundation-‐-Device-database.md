@@ -30,12 +30,7 @@ To break that down a little, we've come up with a couple of guiding principles:
 
 * **Human-Centric & meaningful:** This device database is being built by and for people like you, not just as a mere collection of manufacturer specifications. What we consider "meaningful" is not carved in stone; it is an evolving concept that will be shaped by community feedback and real-world needs. We will prioritize capturing user-relevant information, starting with concepts like privacy implications, long-term battery performance, and the level of home access a device requires.
 
-* **Sustainable & principled:** We will build the database to be scalable and sustainable, operating efficiently within the <img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" /> [Open Home Foundation's](https://www.openhomefoundation.org/) resources and our thriving community. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence. 
-
-# Thoughts on collaboration and general flows
-
-To have some basic guardrails and guide further discussions we have prepared [this document](https://docs.google.com/document/d/1s8UQ-FvM7-fVt19XgsP3exDvScc9cl6AiPSg1sqXNAA/edit?usp=sharing).
-It's by no means "final" but more to be treated as a living guidance.  
+* **Sustainable & principled:** We will build the database to be scalable and sustainable, operating efficiently within the <img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" /> [Open Home Foundation's](https://www.openhomefoundation.org/) resources and our thriving community. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence.  
 
 # Where we're headed
 
@@ -68,6 +63,9 @@ Leveraging the insights from the Foundational MVP, this phase will focus on laun
 For now, our focus is on releasing and analyzing the results of the Foundational MVP as a baseline for the initial MVP thereafter. The insights we gather, coupled with continuous community feedback, will directly inform and guide the further development.
 
 ## How can I contribute?
+
+To have some basic guardrails and to guide further discussions we have prepared [our thoughts on collaboration and general flows](https://docs.google.com/document/d/1s8UQ-FvM7-fVt19XgsP3exDvScc9cl6AiPSg1sqXNAA/edit?usp=sharing).
+The document by no means "final" but more to be treated as a living guidance. 
 
 * Contributing by sharing your (anonymous) <img height="15" alt="image" src="https://github.com/user-attachments/assets/ed44f16f-f430-4dc5-b369-2de113da168b" /> Home Assistant device data is key - as this is a basis for your device database to flourish. So, be sure to participate in sharing your device data. Take a look at the submission protocol and our [Data Use Statement](https://www.openhomefoundation.org/device-database-data-use-statement/) for more information of what device data is being submitted and how it's aggregated before being openly shared with everyone. Rest assured, you can opt out again at any time. 
 
