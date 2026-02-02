@@ -66,12 +66,14 @@ For now, our focus is on releasing and analyzing the results of the Foundational
 
 ## How can I contribute?
 
-To have some basic guardrails and to guide further discussions we have prepared [our thoughts on collaboration and general flows](https://docs.google.com/document/d/1s8UQ-FvM7-fVt19XgsP3exDvScc9cl6AiPSg1sqXNAA/edit?usp=sharing).
+* To have some basic guardrails and to guide further discussions we have prepared [our thoughts on collaboration and general flows](https://docs.google.com/document/d/1s8UQ-FvM7-fVt19XgsP3exDvScc9cl6AiPSg1sqXNAA/edit?usp=sharing).
 The document by no means "final" but more to be treated as a living guidance. 
 
 * Contributing by sharing your (anonymous) <img height="15" alt="image" src="https://github.com/user-attachments/assets/ed44f16f-f430-4dc5-b369-2de113da168b" /> Home Assistant device data is key - as this is a basis for your device database to flourish. So, be sure to participate in sharing your device data. Take a look at the submission protocol and our [Data Use Statement](https://www.openhomefoundation.org/device-database-data-use-statement/) for more information of what device data is being submitted and how it's aggregated before being openly shared with everyone. Rest assured, you can opt out again at any time. 
 
 * Apart from sharing your (anonymous) <img height="15" alt="image" src="https://github.com/user-attachments/assets/ed44f16f-f430-4dc5-b369-2de113da168b" /> Home Assistant device data contributing to the device database is the next step. Which is something we are jointly working on together with you to find the best experience. Join us on our [Discord project channel](https://discord.com/channels/330944238910963714/1361754948949512203) to get further involved in the discussions. 
+
+* Have a feature requests? Great! Head over to the [Discussions](https://github.com/orgs/OHF-Device-Database/discussions) to engage with the community.
 
 ## How and what data is submitted
 
