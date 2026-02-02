@@ -20,7 +20,10 @@ A community-powered resource built from anonymized data shared by
 <img height="15" alt="image" src="https://github.com/user-attachments/assets/ed44f16f-f430-4dc5-b369-2de113da168b" />
 [Home Assistant](https://www.home-assistant.io) users around the world to give everyone the information they need to benefit from [privacy, choice, and sustainability](https://www.openhomefoundation.org/about/) in their smart homes.
 
-To break that down a little, we've come up with a couple of guiding principles:
+We have also published a [blog post](https://www.home-assistant.io/blog/2026/02/02/about-device-database/) to outline
+how we'll build the device database together. 
+
+We aim to work on it based on some guiding principles:
 
 * **A communal effort:** The database is envisioned as a living project, built by and for the community. We will develop simple and effective validation and contribution systems to encourage broad participation. We invite everyone to help enrich the database, guiding its growth into the foundational resource for the smart home ecosystem and source of truth.
 
