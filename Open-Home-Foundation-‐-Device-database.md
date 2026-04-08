@@ -45,9 +45,9 @@ We are taking an iterative approach for launching the device database. This mean
 
 This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from our consenting users it allows us to stress-test, uncover first edge cases and further refine before heading towards public-facing interfaces, i.e. releasing the device database to everyone for consumption and further enrichment. 
 
-We have shipped this iteration with the [Home Assistant 2026.2 release](https://www.home-assistant.io/blog/2026/02/04/release-20262/).
-
-Here is the blog post for more information about it: https://www.home-assistant.io/blog/2026/02/02/about-device-database/
+Note:
+- We have shipped this iteration with the [Home Assistant 2026.2 release](https://www.home-assistant.io/blog/2026/02/04/release-20262/).
+- Here is the blog post for more information about it: https://www.home-assistant.io/blog/2026/02/02/about-device-database/
 
 
 ### 2. [MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22MVP%22)
