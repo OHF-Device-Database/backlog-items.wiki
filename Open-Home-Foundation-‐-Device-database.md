@@ -43,14 +43,14 @@ We are taking an iterative approach for launching the device database. This mean
 
 ### 1. [Foundational MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22Foundational+MVP%22) 
 
-This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from our consenting users it allows us to stress-test, uncover first edge cases and further refine before heading towards public-facing interfaces, i.e. releasing the device database to everyone for consumption and further enrichment.
-
-> [!NOTE] 
-> This is what we are currently working on. Engage with us on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203)! 
+This initial phase is focused on building and validating the core foundation. While gathering and structuring initial device data from our consenting users it allows us to stress-test, uncover first edge cases and further refine before heading towards public-facing interfaces, i.e. releasing the device database to everyone for consumption and further enrichment. 
 
 ### 2. [MVP](https://github.com/orgs/OHF-Device-Database/projects/1/views/1?filterQuery=milestone%3A%22MVP%22)
 
 Leveraging the insights from the Foundational MVP, this phase will focus on launching the first public, consumable version of the device database. The primary goals are to deliver initial value to our users and further establishing a feedback loop. While the final scope of the initial release is flexible, it will be defined by a minimum viable set of device information and ways to interact with it. A core objective for this MVP is to also include an initial system that allows everyone to begin validating data and contributing to the database, including you 🥇 
+
+> [!NOTE] 
+> This is what we are currently working on. Engage with us on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203)!
 
 | **The MVP should**                                                                | **Why?**                                                                                                                                                                                                         |
 |-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
