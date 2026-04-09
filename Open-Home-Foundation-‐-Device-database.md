@@ -14,7 +14,7 @@ Here we are sharing our joint vision, goals and progress for the <img height="15
 
 At its heart, **our vision is simple**:
 
-> [!NOTE]  
+>   
 > _Become a real-world, open & unbiased list of smart home devices – to enable informed decisions, for everyone._
 >  
 
