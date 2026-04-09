@@ -12,7 +12,7 @@ Here we are sharing our joint vision, goals and progress for the <img height="15
 
 ## What it's about
 
-At its heart, our vision is simple:
+At its heart, **our vision is simple**:
 
 _Become a real-world, open & unbiased list of smart home devices – to enable informed decisions, for everyone._
 
