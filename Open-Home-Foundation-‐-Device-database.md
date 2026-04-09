@@ -29,7 +29,6 @@ We aim to work on it based on some guiding principles:
 
 * **Sustainable & principled:** We will build the database to be scalable and sustainable, operating efficiently within the <img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" /> [Open Home Foundation's](https://www.openhomefoundation.org/) resources and our thriving community. Its integrity is a foundational commitment: core principles will not be compromised, and the data will always remain independent of commercial influence.  
 
-> [!NOTE]
 > **Want to engage in more detail or share your feedback**?
 >  
 > Join our <img height="15" alt="image" src="https://github.com/user-attachments/assets/30c4455a-aea9-4f84-93dc-71e6c61a450e" /> [device database project](https://discord.com/channels/330944238910963714/1361754948949512203) channel on Discord!
