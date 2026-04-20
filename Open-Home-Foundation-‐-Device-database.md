@@ -65,7 +65,7 @@ Leveraging the insights from the Foundational MVP, this phase will focus on laun
 | Have first 2-3 metrics we believe are going to be useful for consumption.               | It will show the guiding principle of how the device database will be oriented going further.                                                                                                                           |
 | Have a way to make the database economically sustainable.                          | To remain sustainable we need to evaluate measures in place to make that happen. For now, (optional) affiliate links displayed on the public device page might be an option.                                                                                                                                |
 | Allow everyone to validate the information submitted about any device               | We need to avoid a funnel for moderation, plus the bias that comes with it. We need to find a way to allow people to e.g. +1 and -1 to the information provided or provide more context.|
-| Allow everyone to enrich the information by e.g. proposing changes or adding missing informatio               | In addition to having valid data we also aim to have it appealing for consumption. This includes for instance having a nice product image. |
+| Allow everyone to enrich the information by e.g. proposing changes or adding missing information               | In addition to having valid data we also aim to have it appealing for consumption. This includes for instance having a nice product image. |
 
 ### 3. Going further
 
